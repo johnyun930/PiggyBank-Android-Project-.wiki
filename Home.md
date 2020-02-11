@@ -1,0 +1,14 @@
+This is JongHun Yun Android Project.
+
+In this project, I use
+* customize floating button
+* MPChart Library
+* Fragment
+* Customized toolbar
+* Custom POP Up Activity
+* Animation to change the page
+* Serialization
+* sqlite
+and so on.
+
+Please read Description document if you want to know about this app
